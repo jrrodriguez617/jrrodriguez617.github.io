@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeremy Rodriguez · Data visualization</title>
+  <meta name="description" content="Portfolio of Jeremy Rodriguez: interactive data visualizations built with D3.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./">jeremy rodriguez <span>/ data visualization</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#work">work</a>
+        <a href="#about">about</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">Jeremy<br>Rodriguez</h1>
+          <p class="lede">Replace this with one plain sentence on what you chart and who reads it. Name the kind of data and the kind of question.</p>
+        </div>
+        <dl class="status">
+          <dt>Now</dt>
+          <dd>Your current role or project</dd>
+          <dt>Based in</dt>
+          <dd>Your city</dd>
+          <dt>Open to</dt>
+          <dd>Full-time, remote</dd>
+        </dl>
+      </section>
+
+      <figure class="fig">
+        <figcaption class="fig-label">
+          <span><b>Fig. 1</b> Title of your strongest chart</span>
+          <a href="projects/_template/">Read the project &rarr;</a>
+        </figcaption>
+        <div id="hero-chart"></div>
+        <p class="fig-source">Source: sample data. Replace it with your best result.</p>
+      </figure>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <header class="section-head">
+          <span class="num">01</span>
+          <h2 id="work-title">Selected work</h2>
+        </header>
+        <ol class="index">
+          <li class="entry">
+            <span class="no">01</span>
+            <div>
+              <h3><a href="projects/_template/">Project title one</a></h3>
+              <p><span class="result">One-line result, with a number.</span> Then one sentence on the question you answered.</p>
+            </div>
+            <span class="spark" data-spark="12,14,13,17,16,19,24,22,27,31"></span>
+            <span class="meta">D3, public data<br>2025</span>
+          </li>
+          <li class="entry">
+            <span class="no">02</span>
+            <div>
+              <h3><a href="projects/_template/">Project title two</a></h3>
+              <p><span class="result">One-line result, with a number.</span> Then one sentence on the question you answered.</p>
+            </div>
+            <span class="spark" data-spark="30,28,29,25,26,21,19,20,16,14"></span>
+            <span class="meta">D3, Python, survey<br>2025</span>
+          </li>
+          <li class="entry">
+            <span class="no">03</span>
+            <div>
+              <h3><a href="projects/_template/">Project title three</a></h3>
+              <p><span class="result">One-line result, with a number.</span> Then one sentence on the question you answered.</p>
+            </div>
+            <span class="spark" data-spark="10,11,10,12,11,26,13,12,13,14"></span>
+            <span class="meta">D3, SQL<br>2024</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <header class="section-head">
+          <span class="num">02</span>
+          <h2 id="about-title">About</h2>
+        </header>
+        <div class="prose">
+          <p>Two or three sentences about what you do, what you care about, and what kind of work you want next.</p>
+          <p>One more sentence on how you work: how you pick a question, check your data, and decide what a chart should show.</p>
+          <dl class="spec">
+            <dt>Tools</dt>
+            <dd>D3, JavaScript, HTML and CSS, plus whatever else you use on real projects.</dd>
+            <dt>Data</dt>
+            <dd>The kinds of data you have worked with: survey, financial, public records.</dd>
+            <dt>Before this</dt>
+            <dd>Your previous role or field, in a few words.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <header class="section-head">
+          <span class="num">03</span>
+          <h2 id="contact-title">Contact</h2>
+        </header>
+        <div class="prose">
+          <p>Say what you want people to write to you about, such as roles, freelance projects, or questions about a chart.</p>
+          <p class="email"><a href="mailto:you@example.com">you@example.com</a></p>
+          <ul class="contact-links">
+            <li><a href="https://github.com/yourname">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/yourname">LinkedIn</a></li>
+            <li><a href="resume.pdf">Resume (PDF)</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Jeremy Rodriguez</p>
+      <p>Set in Newsreader and IBM Plex Mono. Charts drawn with D3.</p>
+    </footer>
+  </div>
+
+  <script type="module" src="js/hero.js"></script>
+  <script type="module" src="js/sparks.js"></script>
+</body>
+</html>
