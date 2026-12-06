@@ -1,0 +1,43 @@
+/* Change these few variables to restyle the whole site */
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #666;
+  --accent: #1f4fa3;
+  --border: #e3e3e3;
+  --max: 1000px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+a { color: var(--accent); }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+header { padding-top: 48px; padding-bottom: 24px; }
+h1 { margin: 0; font-size: 2.4rem; }
+.tagline { color: var(--muted); margin: 4px 0 16px; }
+nav { display: flex; gap: 20px; }
+
+section { padding: 32px 0; border-top: 1px solid var(--border); }
+h2 { margin-top: 0; }
+
+/* Project card: preview on top, text below */
+.project { display: grid; gap: 16px; margin-bottom: 40px; }
+.project iframe {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.project h3 { margin: 0 0 8px; }
+.tools { color: var(--muted); font-size: 0.9rem; }
+.links { display: flex; gap: 16px; }
+
+footer { padding: 24px 20px 48px; color: var(--muted); font-size: 0.9rem; }
+
+/* Phones: taller preview since the two charts stack */
+@media (max-width: 760px) {
+  .project iframe { aspect-ratio: 3 / 4; }
+}
